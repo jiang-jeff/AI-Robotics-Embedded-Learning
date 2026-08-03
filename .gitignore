@@ -1,0 +1,11 @@
+# Executable files
+*.exe
+
+# Build folder
+build/
+
+# VS Code settings
+.vscode/
+
+# macOS files
+.DS_Store
